@@ -1,0 +1,32 @@
+.footer-section {
+  background-color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #eee;
+}
+
+.copyright-text {
+  color: #007bff;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.footer-info p {
+  color: #e67e22;
+  font-size: 14px;
+  margin: 5px 0;
+  line-height: 1.5;
+}
+
+.social-icons {
+  margin-top: 20px;
+  font-weight: bold;
+  color: black;
+  font-size: 14px;
+}
+
+.social-icons span {
+  cursor: pointer;
+  margin: 0 5px;
+}
